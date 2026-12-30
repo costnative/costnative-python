@@ -1,0 +1,41 @@
+from enum import StrEnum
+
+
+class SavedDateRange(StrEnum):
+    LAST12COMPLETEMONTHS = "last12CompleteMonths"
+    LAST12COMPLETEWEEKS = "last12CompleteWeeks"
+    LAST12MONTHS = "last12Months"
+    LAST12WEEKS = "last12Weeks"
+    LAST14DAYS = "last14Days"
+    LAST24COMPLETEMONTHS = "last24CompleteMonths"
+    LAST24MONTHS = "last24Months"
+    LAST30DAYS = "last30Days"
+    LAST36COMPLETEMONTHS = "last36CompleteMonths"
+    LAST36MONTHS = "last36Months"
+    LAST3COMPLETEMONTHS = "last3CompleteMonths"
+    LAST3DAYS = "last3Days"
+    LAST3MONTHS = "last3Months"
+    LAST4COMPLETEWEEKS = "last4CompleteWeeks"
+    LAST4WEEKS = "last4Weeks"
+    LAST6COMPLETEMONTHS = "last6CompleteMonths"
+    LAST6MONTHS = "last6Months"
+    LAST7DAYS = "last7Days"
+    LAST90DAYS = "last90Days"
+    LASTMONTH = "lastMonth"
+    LASTQUARTER = "lastQuarter"
+    LASTWEEK = "lastWeek"
+    LASTYEAR = "lastYear"
+    THISMONTH = "thisMonth"
+    THISQUARTER = "thisQuarter"
+    THISWEEK = "thisWeek"
+    THISYEAR = "thisYear"
+    THROUGHMONTHEND = "throughMonthEnd"
+    THROUGHNEXT3MONTHS = "throughNext3Months"
+    THROUGHNEXT6MONTHS = "throughNext6Months"
+    THROUGHNEXTMONTH = "throughNextMonth"
+    THROUGHQUARTEREND = "throughQuarterEnd"
+    THROUGHYEAREND = "throughYearEnd"
+    YEARTODATE = "yearToDate"
+
+    def __str__(self) -> str:
+        return str(self.value)
